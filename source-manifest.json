@@ -1,0 +1,475 @@
+{
+  "snapshot": "parked-2026-10-23",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 125,
+      "sha256": "29c3503815cbf6ba64b7a7b08ee8698d76bcc3fe1a086709c32728fb658e7114"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 145,
+      "sha256": "dcd5f0f808e705ffe9be78ccb840c9498df8bfc6b5ce7a8175381e0514455a22"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1001,
+      "sha256": "ad7ff9d11f4e0f64c2b696064da7ab9c9df0f4bf6983a697cfaf4d92aa6d4690"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8703,
+      "sha256": "d540c8dfc0ec876e28e6fa1e43ad727a8280ae5736d6c880c88ec2607c3edd62"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "bytes": 2699,
+      "sha256": "92c58eff61b20c3bf762726aea803897f1d3fd12f7a4a5e547084e35e3d0e635"
+    },
+    {
+      "path": "docs/RESUME.md",
+      "bytes": 5227,
+      "sha256": "a910a50d1265539bc7b2d073c93288ab80e65be4d77769be455f7b5b2507698a"
+    },
+    {
+      "path": "docs/SNAPSHOT-VALIDATION.md",
+      "bytes": 1359,
+      "sha256": "06e8ea5aa6a0c4d4fdc7192537a3be8cfe8a147c841a10a2d2f3b2cb1981c6da"
+    },
+    {
+      "path": "docs/history/CARRIER-DESIGN-REVISION.md",
+      "bytes": 16888,
+      "sha256": "ad6ebb82ca303833fbd341333202b22e095a09a8bc63824ffbcb41607b87b270"
+    },
+    {
+      "path": "godot/chrononaut/.gitignore",
+      "bytes": 17,
+      "sha256": "f0bc06e4ae4c0b6ce06abf3166730bc543c50fcfe98eb658aea0f5dfab67760d"
+    },
+    {
+      "path": "godot/chrononaut/ART-DIRECTION.md",
+      "bytes": 8490,
+      "sha256": "02f79f4adfbb0480b388ebdb0a6951553f0bccfb31e94ad5a1ef09116bcce49f"
+    },
+    {
+      "path": "godot/chrononaut/CORRIDOR-STUDY.md",
+      "bytes": 3372,
+      "sha256": "6245506a707c717c15ff403940fd3e6bb7178baf0d5585b5f46535a4b66589a7"
+    },
+    {
+      "path": "godot/chrononaut/Launch.ps1",
+      "bytes": 1280,
+      "sha256": "36c13c346c9c8493431c6edcccc591d627786655c1fe4fe55ad2f039dcace634"
+    },
+    {
+      "path": "godot/chrononaut/Play Chrononaut.cmd",
+      "bytes": 120,
+      "sha256": "c5752bbf47aee7e4fe4f85b8f8531238b8222a041f86ce17f88824eb5bffe60c"
+    },
+    {
+      "path": "godot/chrononaut/README.md",
+      "bytes": 7430,
+      "sha256": "c97b3c899f292fa3dcc67e09ea5b13271fc43a6d2077cdfc4fa207af226ee019"
+    },
+    {
+      "path": "godot/chrononaut/Round Trip.cmd",
+      "bytes": 126,
+      "sha256": "424acf4060d3a2fc525f738c88395c93dcd3a0e762545a3d9bf8f98b779deeba"
+    },
+    {
+      "path": "godot/chrononaut/Walk Corridor.cmd",
+      "bytes": 124,
+      "sha256": "5213b562e187d8096be11b0ecc95a1449a88bd7bbaa1491c976b63f5fe12e569"
+    },
+    {
+      "path": "godot/chrononaut/art/.gdignore",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "godot/chrononaut/art/build_ships.py",
+      "bytes": 4572,
+      "sha256": "bc4d6d2ed0f25b8988d05108a344f3db945ade434d20d2b23a2f12b1efb1447b"
+    },
+    {
+      "path": "godot/chrononaut/art/chrononaut-ships.blend",
+      "bytes": 174169,
+      "sha256": "4053a88de164aa156b45dae14d242cfaabf9b8799302f141eaa97b0365e3765e"
+    },
+    {
+      "path": "godot/chrononaut/art/detail_ships.py",
+      "bytes": 2397,
+      "sha256": "047e0441e1fb9c5e697816d330cc10165663dcba304f8406fbe14a949bfae9a4"
+    },
+    {
+      "path": "godot/chrononaut/art/style-studies/A-industrial-retro.png",
+      "bytes": 2532298,
+      "sha256": "e62d0cf989ad7dfcabeeaf36c53a6457a6a48eadbbeada1d3e0861c7263db913"
+    },
+    {
+      "path": "godot/chrononaut/art/style-studies/B-cinematic.png",
+      "bytes": 2545596,
+      "sha256": "37c4b5535cf0a6543fce58eee6d7ca4a2e87e15e36cd89b1ee906b8a0894887c"
+    },
+    {
+      "path": "godot/chrononaut/art/style-studies/README.md",
+      "bytes": 5222,
+      "sha256": "bba398491f52719f489238f468648d613db3f4dc708e0a5a72734a6416679d3d"
+    },
+    {
+      "path": "godot/chrononaut/assets/carrier.glb",
+      "bytes": 284412,
+      "sha256": "3a8ae75164003705d7c49df4f5bc73d77a52ad6200b1d32de22b0702de33ccbd"
+    },
+    {
+      "path": "godot/chrononaut/assets/carrier.glb.import",
+      "bytes": 1143,
+      "sha256": "5f626d4bcda5899292187e768d4a5d37407a1dc5e996931c9bc57697fbdd07c5"
+    },
+    {
+      "path": "godot/chrononaut/assets/collision.json",
+      "bytes": 1233,
+      "sha256": "b8b76e00848a51c5b9529c3f53ee583dac272688eea1918ab538c6cbc0dca1a3"
+    },
+    {
+      "path": "godot/chrononaut/assets/scout.glb",
+      "bytes": 29080,
+      "sha256": "a681733391dd3821a7f894f06d65f01596b875ebae6c41a2919d6d2f8720da2b"
+    },
+    {
+      "path": "godot/chrononaut/assets/scout.glb.import",
+      "bytes": 1137,
+      "sha256": "29187e2159a42fdd56d9c6a0239c747269617368586442a49d7264b3be3e17f3"
+    },
+    {
+      "path": "godot/chrononaut/corridor.tscn",
+      "bytes": 170,
+      "sha256": "a65f6da3120cda6b7b7908b38caf9b5f19286251188487f33aac5405a5729739"
+    },
+    {
+      "path": "godot/chrononaut/main.tscn",
+      "bytes": 163,
+      "sha256": "c79b38faffe19e488cd728629f91ee6e4616d4b113177fe4bcc8efa97b09db43"
+    },
+    {
+      "path": "godot/chrononaut/project.godot",
+      "bytes": 501,
+      "sha256": "fe8e5796af59777cf6b2f02599868e7af1377805317a389d659dff92b31e4173"
+    },
+    {
+      "path": "godot/chrononaut/scripts/carrier_interior.gd",
+      "bytes": 6448,
+      "sha256": "4e4ec10e848d5566291e812f706273a6d0aac15b3d632ad1311a22878560c0b5"
+    },
+    {
+      "path": "godot/chrononaut/scripts/carrier_interior.gd.uid",
+      "bytes": 19,
+      "sha256": "86b22ccf57a5963b092cef8933103e3e9387a3e9c2b2206581730196c2d96e72"
+    },
+    {
+      "path": "godot/chrononaut/scripts/corridor.gd",
+      "bytes": 17536,
+      "sha256": "d8d4c1dc38b391a5286e97e92c27b3be5474405f13669f1a67f4d50661f99888"
+    },
+    {
+      "path": "godot/chrononaut/scripts/corridor.gd.uid",
+      "bytes": 20,
+      "sha256": "87508507378f60051c17d62ab306e274bc1561a163297392519a8208a0390e67"
+    },
+    {
+      "path": "godot/chrononaut/scripts/journey_console.gd",
+      "bytes": 11063,
+      "sha256": "c535a7da4f206dd45c5375ecb0a506427a6177c9a7db6cc4136c52c16d33d28a"
+    },
+    {
+      "path": "godot/chrononaut/scripts/journey_console.gd.uid",
+      "bytes": 20,
+      "sha256": "a3077d7e9eada5ba44eeb81770be00af1eb78a0b55bac0e6314c4023517a5346"
+    },
+    {
+      "path": "godot/chrononaut/scripts/main.gd",
+      "bytes": 17688,
+      "sha256": "db8bb9a877df80db2e89a68b2809dde3fc4a134e0e55c165c40d64e2640e48ee"
+    },
+    {
+      "path": "godot/chrononaut/scripts/main.gd.uid",
+      "bytes": 19,
+      "sha256": "875547343eec25286dca81b2b78e31c94afd133433e9df81f9649a4ef92b331b"
+    },
+    {
+      "path": "godot/chrononaut/scripts/relativity.gd",
+      "bytes": 2410,
+      "sha256": "56d9df6a13be25982f5b468b4e028110c97eaad7b00660f4837b530efa538417"
+    },
+    {
+      "path": "godot/chrononaut/scripts/relativity.gd.uid",
+      "bytes": 20,
+      "sha256": "309c37c71a87cf0f9de4f531f721d7848a704e753073691924ff9963bf1b8968"
+    },
+    {
+      "path": "godot/chrononaut/tests/.gdignore",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "godot/chrononaut/tests/CONNECTED-CARRIER.md",
+      "bytes": 1164,
+      "sha256": "541147c2eede75370cc498819d99bd334135b625627004f1b1c072bcfd3bfdc1"
+    },
+    {
+      "path": "godot/chrononaut/tests/VALIDATION.md",
+      "bytes": 1337,
+      "sha256": "e74b57fa6f04bcd86261a6d6f57124e80ee92fb96fe93dca89ac1dbf2bdf688c"
+    },
+    {
+      "path": "godot/chrononaut/tests/approach.png",
+      "bytes": 71107,
+      "sha256": "8c220eb971c809e34006e861678151c1ebdbdb15ea43844d4ce33e220ed93d35"
+    },
+    {
+      "path": "godot/chrononaut/tests/approach.png.import",
+      "bytes": 934,
+      "sha256": "dd88d9c434bbd3a8e5b4d737a19679b659b6e3b4b1fa14ce54e8d7ecc3ad1a84"
+    },
+    {
+      "path": "godot/chrononaut/tests/connected-corridor.png",
+      "bytes": 823108,
+      "sha256": "623fd86e126e6068ea255a3a9374cc38ec561bd6c7c5226e2d7af089cc26d259"
+    },
+    {
+      "path": "godot/chrononaut/tests/corridor-entry.png",
+      "bytes": 883806,
+      "sha256": "666f340434e3049f97ea620b8af7eaef179e36566b76593896fee1b654ed1c31"
+    },
+    {
+      "path": "godot/chrononaut/tests/corridor-materials.png",
+      "bytes": 946173,
+      "sha256": "d33c3180d175e59f978e303c054adb7042fa998065adab5a10f7387d5148ec92"
+    },
+    {
+      "path": "godot/chrononaut/tests/corridor-return.png",
+      "bytes": 781038,
+      "sha256": "6f0ec0f3776d25922ac4aea76363f147c99c6f8b50a6b8fad321a88bcc2f533e"
+    },
+    {
+      "path": "godot/chrononaut/tests/destination-menu.png",
+      "bytes": 416701,
+      "sha256": "3a13bcdcef4fbd7c1f3467fe89ce17bae72cac7a36f2f7f0e5793606a544fb35"
+    },
+    {
+      "path": "godot/chrononaut/tests/hangar.png",
+      "bytes": 667552,
+      "sha256": "4ffb532d1871f5c2054dfdd11b6ca5b3af820c0906aa59286cb96d1993f2e4c3"
+    },
+    {
+      "path": "godot/chrononaut/tests/hangar.png.import",
+      "bytes": 927,
+      "sha256": "efd0141b7027aa603bdc9840876285e5b9d1f89352f4ae2fe680bbc779b8b94c"
+    },
+    {
+      "path": "godot/chrononaut/tests/journey-fixtures.json",
+      "bytes": 15700,
+      "sha256": "b0497dc8e95de226b131bd659b36926df254f307bf318ff1309cada5f1f9d445"
+    },
+    {
+      "path": "godot/chrononaut/tests/journey-message.png",
+      "bytes": 187071,
+      "sha256": "784e7c7eeb7c7151525a7a17423330794142f9adf37bc58787013a655e5716f9"
+    },
+    {
+      "path": "godot/chrononaut/tests/journey-preview.png",
+      "bytes": 173528,
+      "sha256": "a4d12796594872c5293f0ed97f3b7de8a6b3beb9919042b6ea28e2b2241d2126"
+    },
+    {
+      "path": "godot/chrononaut/tests/journey-reunion.png",
+      "bytes": 196105,
+      "sha256": "c9a50491f50e13812bd7b0842b4df53951fad0167dc05aa94ad11e48520aba81"
+    },
+    {
+      "path": "godot/chrononaut/tests/navigation.png",
+      "bytes": 532503,
+      "sha256": "b4a03244f494475837064aab24aa057dbfb15e75b5536887378d1585a498ea57"
+    },
+    {
+      "path": "godot/chrononaut/tests/navigation.png.import",
+      "bytes": 940,
+      "sha256": "62eb33fd9843616d738b3ea6cc4de07513d5796f1e46dacbea40349e9b530fc9"
+    },
+    {
+      "path": "godot/chrononaut/tests/relativity_test.gd",
+      "bytes": 2542,
+      "sha256": "04766454ed8795356f32713820d9d938d6b692281d3c931cdc62f72a3095d6d8"
+    },
+    {
+      "path": "sites/chrononaut/.gitignore",
+      "bytes": 55,
+      "sha256": "45f834e3f71cb0a9be0326c84bdaec4fd196f7a9ea42f894716d1fd177117b2e"
+    },
+    {
+      "path": "sites/chrononaut/README.md",
+      "bytes": 1958,
+      "sha256": "d26a7fadd22874e94feba83a90184bca5a429f633bada1f2630df1064432e5a6"
+    },
+    {
+      "path": "sites/chrononaut/REASSESSMENT.md",
+      "bytes": 5975,
+      "sha256": "bf99813555796e336dc1fbe112a54b3774c9ad96cfe0e7423f05648079924d86"
+    },
+    {
+      "path": "sites/chrononaut/design/EXPANDED-GAME-DESIGN.md",
+      "bytes": 10576,
+      "sha256": "03af35ad6b54ca724fc6eb94a23a350fae914bf90bf01aaf7e5c9fac0230c27b"
+    },
+    {
+      "path": "sites/chrononaut/design/PROTOTYPE-BRIEF.md",
+      "bytes": 13543,
+      "sha256": "9c03024f9114f798855a63cdedeadd884263ea5b4e01123b26971883a2a505ec"
+    },
+    {
+      "path": "sites/chrononaut/design/README.md",
+      "bytes": 1240,
+      "sha256": "dfba131dd8d955a214b2e09f9e8bf185dc32bd6261b098abdf68792ba83956eb"
+    },
+    {
+      "path": "sites/chrononaut/design/orbital_calculator.py",
+      "bytes": 3949,
+      "sha256": "88e4200f214ed7666928613e51b758ca38949667274dd0793e48f6a7efa3cf32"
+    },
+    {
+      "path": "sites/chrononaut/design/physics.py",
+      "bytes": 1902,
+      "sha256": "eff6e526411db0c1fb002d93b360385ee02e0b68efdce2d8710c9c80c87f4aa1"
+    },
+    {
+      "path": "sites/chrononaut/design/test_orbital_calculator.py",
+      "bytes": 1835,
+      "sha256": "d0024259ffccbf208e8f56ef716298fdf2852948b7bd9d35a15335fbfa2649aa"
+    },
+    {
+      "path": "sites/chrononaut/design/test_physics.py",
+      "bytes": 1250,
+      "sha256": "8b0e3440d2acfbd41f952babed73448400c7174fb6b2d193487c8d8700e8107f"
+    },
+    {
+      "path": "sites/chrononaut/dist/app.js",
+      "bytes": 21552,
+      "sha256": "a713f3bcacd7e78b98b77e41c9b57b10aaccb6c512071a3c7d2336a7e4da5703"
+    },
+    {
+      "path": "sites/chrononaut/dist/catalogue-corrections.js",
+      "bytes": 724,
+      "sha256": "7b5d1eb36b477bfbbff53f9249f9ba18397e3b50b251365e46819e4e1a5c4730"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/earth-horizons.json",
+      "bytes": 158023,
+      "sha256": "0fe854dfc5cd373162960814f77a228ef577b3795d836b5322b90ade1985b7c0"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/ephemerides.json",
+      "bytes": 929953,
+      "sha256": "a08b543f19b86fcf2482e214a9deaccfbbc14e68d820f9707de24046a3765761"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/exoplanets.json",
+      "bytes": 500914,
+      "sha256": "c58566fb2ad4c02d00d9f3709d6e4794455e08c79c3fbaa24b225043342473bc"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/jupiter-horizons.json",
+      "bytes": 154851,
+      "sha256": "53a830e019a1ba9dced3b7e9f0873fe22bed4e16523a06935c47caaafe80b7f2"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/mars-horizons.json",
+      "bytes": 154969,
+      "sha256": "e8c3cf96725bfb9a06a42dad7ba9b744eea0f1c0f13a901bf8980cb9e1f0ce20"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/neptune-horizons.json",
+      "bytes": 153790,
+      "sha256": "04acc3b0182e8b0dbdf349061d18c9302edd3132f22ae267dbc7ead1255e7078"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/saturn-horizons.json",
+      "bytes": 154187,
+      "sha256": "4b4a61b42202970cf6424d23f9c8bd7dd6da99aa012639b04f1bd95c56938f84"
+    },
+    {
+      "path": "sites/chrononaut/dist/data/uranus-horizons.json",
+      "bytes": 153986,
+      "sha256": "3f95121f58d504abdb7667db1d463379cf8502154b600b9dbbef3d01a448af80"
+    },
+    {
+      "path": "sites/chrononaut/dist/index.html",
+      "bytes": 13699,
+      "sha256": "2e2b66896072990ac2d0fa28c202a2c86cc36d2abefe7b57136e78cdbbef6b41"
+    },
+    {
+      "path": "sites/chrononaut/dist/math.js",
+      "bytes": 6940,
+      "sha256": "27e8788baa1dac667fb4d37fde41c1edd16631b9de76c6aa1b88260f24beb705"
+    },
+    {
+      "path": "sites/chrononaut/dist/mission-model.js",
+      "bytes": 2375,
+      "sha256": "9cb37800bd9228e7554f1f7ba8f643004d2884e8f47adc2b865bbac280695a71"
+    },
+    {
+      "path": "sites/chrononaut/dist/play.css",
+      "bytes": 3910,
+      "sha256": "6ce9b3cb8041eaf81a082dfe1dc89dfdcac7500bbe382db10c105146b53e2d37"
+    },
+    {
+      "path": "sites/chrononaut/dist/play.html",
+      "bytes": 3298,
+      "sha256": "0984538ffe9d92238f235b7e3e6ea1915c87f621a96f53ac381c9979a9047c0b"
+    },
+    {
+      "path": "sites/chrononaut/dist/play.js",
+      "bytes": 10867,
+      "sha256": "00238f61bba3afe240d2517a99ab80af9af16c0ab0caf993039ce63ebcb1b22f"
+    },
+    {
+      "path": "sites/chrononaut/dist/search-worker.js",
+      "bytes": 3133,
+      "sha256": "791a2ca686b9c23edbee1d39e315fc0c3ccab9eae6fb30374d5c317d0e44dbb7"
+    },
+    {
+      "path": "sites/chrononaut/dist/style.css",
+      "bytes": 10063,
+      "sha256": "7aedd290dbbabcfc56137280e90f104546e718fef3a1ffc8c8ff9bf7d663b2d7"
+    },
+    {
+      "path": "sites/chrononaut/package.json",
+      "bytes": 114,
+      "sha256": "b22f6018266bbcfbd314a933e9e2aa36b3d0c39de8b2a6345ae7dbb784c051da"
+    },
+    {
+      "path": "sites/chrononaut/tests/math.test.mjs",
+      "bytes": 2506,
+      "sha256": "784194d95fa05e37c4ec250636e0424ee2f6dc1f698c1eb5f98d170a03525d82"
+    },
+    {
+      "path": "sites/chrononaut/tests/mission.test.mjs",
+      "bytes": 1145,
+      "sha256": "7344cc9e42e2471443ab328d47cf177eaec75d4102ecac144ce0ad9faf09b517"
+    },
+    {
+      "path": "sites/chrononaut/tools/check-search.mjs",
+      "bytes": 1542,
+      "sha256": "8a4e48885a3b39dce024e4a9632fc2c4ad3bffb1a3dbf7d4c32e3b57776dd80c"
+    },
+    {
+      "path": "sites/chrononaut/tools/fetch_data.py",
+      "bytes": 2921,
+      "sha256": "a50ac137515d26d483ce36b7837f108f7b9a40e987d9a2b4ff7a86685dcecbee"
+    },
+    {
+      "path": "tools/verify_snapshot.py",
+      "bytes": 621,
+      "sha256": "59b5477fb1bf77d4325a3d229f80b03faac6d7b41a52082887c5157845fb890f"
+    }
+  ]
+}

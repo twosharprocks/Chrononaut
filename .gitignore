@@ -1,0 +1,15 @@
+.godot/
+.openai/
+__pycache__/
+node_modules/
+*.pyc
+*.blend1
+*.log
+.env
+.env.*
+!.env.example
+export_credentials.cfg
+build/
+exports/
+*.zip
+*.bundle

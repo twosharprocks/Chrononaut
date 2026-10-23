@@ -1,0 +1,5 @@
+* -text
+*.blend binary
+*.glb binary
+*.png binary
+# Preserve exact snapshot bytes on every platform; source text is UTF-8/LF.
