@@ -2,6 +2,25 @@
 
 Development is parked for a 2027 review. The [playable prototype](../README.md#playable-today) demonstrates the October flight and science work. This document describes the intended project.
 
+## Parallel development with Speleonaut
+
+The 2027 plan brings two exploration games under OpenExploration. Chrononaut looks outwards from Earth orbit. Speleonaut takes players into underwater caves, with options for assisted exploration, simulated diving, guided expeditions and scientific investigation. Each project should give players a place worth exploring and researchers a way to test an idea.
+
+| Proposed milestone | Chrononaut | Speleonaut |
+|---|---|---|
+| Presence | Walk Kepler’s rotating habitat | Explore one underwater chamber at human scale |
+| Physics | Compare rotation, microgravity and lunar gravity | Investigate buoyancy and underwater optics |
+| Evidence | Inspect astronomical observations and star catalogues | Compare photographs, survey observations and reconstructed surfaces |
+| Deep time | Explore trajectories and cosmological histories | Simulate cave formation and compare it with documented geometry |
+| Research | Reproduce an experiment in the Observatory | Test competing formation models in the Karst Laboratory |
+| Adventure | Carry the Guide’s archive to the Moon | Experience a documented expedition through The Unseen Atlas |
+
+Start by comparing how people judge scale and orientation in VR. In each prototype, ask players to identify a feature at human scale, find it on a miniature model and return to it. Check whether they retain their bearings and can tell an observation from an interpretation.
+
+Compare results before sharing code. Potential areas of reuse include VR interaction, source and uncertainty labels, time controls, visual comparisons and reproducible experiment records. Keep the physics models independent. Decide on a common engine or toolkit only when the prototypes demonstrate a shared need.
+
+Speleonaut would use reviewed derivatives from OpenExploration’s CaveFlow workflow. Keep sensitive site records and research assets private. Each project has its own release decisions, and each cave edition needs permission for its intended use. The distribution plan below applies to Chrononaut.
+
 ## Distribution and preservation
 
 Someone who finds the Guide decades from now should be able to repeat its experiments without a Steam account. Someone who buys the game should get a complete adventure even if development ends with the Moon.

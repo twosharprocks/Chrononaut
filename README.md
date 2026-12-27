@@ -87,6 +87,8 @@ The code is tested within these assumptions; it has not received independent sci
 
 The aim is a digital twin of the observable universe. Players can plan flights using real astronomical data, investigate delayed signals and leave discoveries for future researchers. The Guide also has a purpose outside the game. Its readers should be able to recover knowledge and repeat experiments with the tools available to them.
 
+For 2027 we plan to develop Chrononaut alongside **Speleonaut**, an underwater cave exploration game, as part of **OpenExploration**. The first proposed VR studies pair Kepler’s rotating habitat with a submerged chamber to explore how players perceive scale and orientation. See the [parallel development plan](docs/DIRECTION.md#parallel-development-with-speleonaut).
+
 The agreed distribution direction pairs **free, open-source scientific tools** with a **paid game on Steam** and **freely accessible educational material** with illustrated print editions for sale. Licensing decisions are pending. See the [2027 review questions](docs/DIRECTION.md#distribution-and-preservation).
 
 ## Repository map

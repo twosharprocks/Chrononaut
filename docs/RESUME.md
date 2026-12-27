@@ -4,6 +4,8 @@
 
 ## First session in 2027
 
+Review the [parallel OpenExploration milestones](DIRECTION.md#parallel-development-with-speleonaut) with Speleonaut’s plans. Keep separate work sessions and resume each project only when requested. Use the Kepler study to compare VR scale and orientation with the proposed underwater chamber before selecting shared technology.
+
 1. Inspect Git status, branch, remote and changes since the October tag. Preserve newer work. Review the distribution boundaries and open licensing questions before accepting contributions.
 2. Review the [Kepler geometry](kepler/geometry.svg) alongside the [station studies](DIRECTION.md#kepler-and-the-moon). Confirm the engine and scope with the project owner.
 3. Proposed first experiment: walk the rotating deck, release a ball, approach the hub and compare with lunar gravity. Check crew orientation, trajectory and camera comfort before committing to a larger environment.
