@@ -1,10 +1,12 @@
 # Chrononaut
 
-**Explore the stars. Return to a different time.**
+**Explore the universe. Decide what knowledge should outlive you.**
 
-Chrononaut is an early space-exploration game about relativity, delayed communication and the futures we choose to enter. A small exploration craft docks with a larger interstellar carrier—a walkable home for journeys during which years aboard and years on Earth can diverge.
+Chrononaut is a space exploration game and scientific sandbox. The planned opening follows a field researcher helping to found *The Chrononaut's Companion*, a guide to rebuilding civilisation. Your first expedition takes a copy from Earth orbit to the Moon.
 
-**Status: parked development snapshot · 23 October 2026.** Development is paused pending a move to a more capable PC. This repository preserves the playable prototype, editable assets, science workbench and design work. It is not a finished game, a complete galaxy simulation or a production release.
+**Development parked · 27 December 2026.** You can play the October carrier prototype and use the browser Flight Lab today. The proposed Kepler station, lunar expedition and standalone Observatory are design work for review in 2027.
+
+[Read the design and distribution plan](docs/DIRECTION.md) · [Resume development](docs/RESUME.md) · [Browse the frozen prototype](https://github.com/twosharprocks/Chrononaut/tree/v0.1.0-parked.20261023)
 
 ![The connected carrier corridor, rendered in Godot](godot/chrononaut/tests/connected-corridor.png)
 
@@ -77,24 +79,15 @@ Fuel, engineering feasibility, shielding, stellar motion and gravitational time 
 
 The code is tested within these assumptions; it has not received independent scientific certification. See [model and data provenance](docs/PROVENANCE.md).
 
-## Direction and ambitions
+## Where the project is heading
 
-The long-term aim is to make time differences tangible through exploration, communication, relationships and returning home. The carrier provides continuity while the outside world changes.
+![Kepler concept with a rotating habitat and a modular research station](docs/kepler/exterior.png)
 
-Retained future ideas include black-hole retreats, uploaded consciousness, generation ships overtaken by later expeditions, DNA archives and life seeding, and diverging far-future societies. FTL travel and hyperspace communications would be explicit fictional branches with declared causal rules, separate from the sublight baseline.
+*Kepler in low Earth orbit, circa 2040. AI-generated concept art for the proposed opening.*
 
-The visual direction has evolved beyond the original 32-bit proposal: angular industrial forms, convincing materials, neutral-white lighting and readable spatial depth. *Interstellar* and *The Expanse* are design references for functional spacecraft, not sources of copied assets. Humour, engaging characters and secrets remain possible later additions; mechanics and art direction currently take priority.
+The aim is a digital twin of the observable universe. Players can plan flights using real astronomical data, investigate delayed signals and leave discoveries for future researchers. The Guide also has a purpose outside the game. Its readers should be able to recover knowledge and repeat experiments with the tools available to them.
 
-## Resume priorities
-
-1. Reproduce the tests and playable flow on the new PC; measure rendering performance.
-2. Add persistent mission saves and connect the journey to activity aboard the walkable carrier.
-3. Develop a recognisable Earth-return scene and one meaningful mission decision with consequences.
-4. Integrate sourced destination inspection; decide where the orbital workbench fits.
-5. Resolve the carrier's gravity layout and refine exterior/scout assets.
-6. Add one carefully specified speculative scenario after the baseline loop is convincing.
-
-See [RESUME.md](docs/RESUME.md) for the handoff, known limitations and verification commands. Development remains parked until explicitly resumed.
+The agreed distribution direction pairs **free, open-source scientific tools** with a **paid game on Steam** and **freely accessible educational material** with illustrated print editions for sale. Licensing decisions are pending. See the [2027 review questions](docs/DIRECTION.md#distribution-and-preservation).
 
 ## Repository map
 
@@ -104,7 +97,7 @@ See [RESUME.md](docs/RESUME.md) for the handoff, known limitations and verificat
 | `sites/chrononaut/` | Browser workbench, data snapshots, narrative prototype and scientific tests |
 | `docs/` | Current handoff, provenance and historical design records |
 | `tools/` | Source-manifest verification |
-| `source-manifest.json` | File sizes and SHA-256 hashes of this publication snapshot |
+| `source-manifest.json` | File sizes and SHA-256 hashes of the October 2026 tag |
 
 ## Sharing and attribution
 

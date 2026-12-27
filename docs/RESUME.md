@@ -1,23 +1,28 @@
 # Resume Chrononaut
 
-**Parked: 23 October 2026.** Preserve this baseline; do not treat a pending roadmap item as completed. The root README is the current public description. Older design documents are historical references.
+**Parked 27 December 2026.** Wait for an explicit request to resume feature work. Start with the [December design decisions](DIRECTION.md) and [playable baseline](../README.md). Earlier ship, engine and roadmap choices are open to review.
 
-## First session on the new PC
+## First session in 2027
 
-1. Copy the complete transfer folder from USB to a local drive. Run its `Verify-Transfer.ps1` before changing files.
-2. Open the `Chrononaut/` folder as the development checkout. It contains the public source and local Git history. The separate bundle can reconstruct that history offline.
-3. Install Godot 4.7.2 standard, Python 3 and Node.js if running tests. Install Blender if editing spacecraft; the asset session used Blender 5.2.2 LTS. These tools are not bundled. The last native renderer was Compatibility/OpenGL on Intel Iris Xe.
-4. Import `godot/chrononaut/project.godot`; Godot rebuilds `.godot` caches. Start from navigation and complete a round trip, then try the approach/docking/walking route.
-5. Run the checks below. Only then branch for new work. The preserved original backup is recovery material, not the default working copy.
+1. Inspect Git status, branch, remote and changes since the October tag. Preserve newer work. Review the distribution boundaries and open licensing questions before accepting contributions.
+2. Review the [Kepler geometry](kepler/geometry.svg) alongside the [station studies](DIRECTION.md#kepler-and-the-moon). Confirm the engine and scope with the project owner.
+3. Proposed first experiment: walk the rotating deck, release a ball, approach the hub and compare with lunar gravity. Check crew orientation, trajectory and camera comfort before committing to a larger environment.
+4. Re-run the relevant baseline checks before changing behaviour. The existing prototype passed import, numerical, integration, smoke and browser tests on the second development PC with Godot 4.7.2. Blender 5.2.3 LTS was available there.
 
-No personal vault, Google Drive mount, Codex workspace location, MCP server or ChatGPT subscription is needed to run the project. Any AI/MCP setup on the new PC is optional development tooling and should be configured there, rather than copying account credentials.
+## Frozen baseline and verification
 
-## Verification
-
-From the repository root, with executable names available on PATH:
+The source manifest records the 94 files of `v0.1.0-parked.20261023` at `26ba783716a6b9cf6c83590f8fec33d7036b53f1`. Run the following from the repository root to verify that version in a separate checkout. Choose an unused destination.
 
 ```sh
-python tools/verify_snapshot.py
+git worktree add --detach ../chrononaut-october v0.1.0-parked.20261023
+python ../chrononaut-october/tools/verify_snapshot.py
+```
+
+On December main the verifier reports intentional differences in AGENTS.md, README.md and docs/RESUME.md. Inspect changes with `git diff v0.1.0-parked.20261023 --stat`. The verifier checks only files listed in the manifest.
+
+Run these checks on the working version from the repository root with Godot available as `godot`.
+
+```sh
 godot --headless --path godot/chrononaut --editor --import --quit
 godot --headless --path godot/chrononaut --script tests/relativity_test.gd
 godot --headless --path godot/chrononaut -- --journey-test
@@ -25,9 +30,9 @@ godot --headless --path godot/chrononaut -- --smoke-test
 node --test sites/chrononaut/tests/math.test.mjs sites/chrononaut/tests/mission.test.mjs
 ```
 
-The source manifest verifies the frozen snapshot; after editing, changed-file reports are expected. Numerical tests cover 765 comparisons plus causal/ordering assertions. Journey integration covers navigation, signal delivery/reply, survey choice, reunion, pause and time-skipping invariance. The longer smoke test exercises actual flight and walking collisions. Remove `--headless` from the journey test to refresh screenshots. The packaged screenshot baseline comes from the 19 October rendered tests.
+Numerical tests cover 765 comparisons plus causal/ordering assertions. Journey integration covers navigation, signal delivery/reply, survey choice, reunion, pause and time-skipping invariance. The longer smoke test exercises actual flight and walking collisions. Remove `--headless` from the journey test to refresh screenshots. The packaged screenshot baseline comes from the 19 October rendered tests.
 
-## Current design decisions
+## October prototype reference
 
 - Scout Minnow docks with carrier Wayfarer; the large craft is the interstellar home.
 - Native 3D flight plus first-person interiors. A's angular geometry with B's materials/lighting is the selected style.
@@ -52,7 +57,7 @@ Paths starting with `scripts/`, `art/` or `assets/` above are relative to `godot
 
 Mission state is in memory only. Resetting a profile or closing the program loses it. Native Earth reunion is a report, not a new walkable environment. Navigation has three rounded distances and a schematic chart; the measured catalogue and orbital planner remain browser-only. Black holes, uploads, FTL, life seeding, dynamic societies, stellar motion and engineered spin/thrust gravity are unimplemented. Uniform local gravity, assisted capped flight and timed bay pressure remain approximations.
 
-Prioritise save/load, gameplay aboard during transit, a stronger return experience and destination inspection. Settle the carrier's gravity architecture before adding many rooms. Keep astronomical coordinates separate from metre-scale local physics. Never conflate a distant event with receipt of its light, or apply an extra dilation factor to a docked scout.
+Keep astronomical coordinates separate from metre-scale local physics. Never conflate a distant event with receipt of its light, or apply an extra dilation factor to a docked scout.
 
 ## Recovery material
 
